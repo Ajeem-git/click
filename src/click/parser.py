@@ -501,7 +501,7 @@ class _OptionParser:
                 )
 
                 if multichar_opt is not None and multichar_opt != arg:
-                    raise NoSuchOption(multichar_opt, ctx=self.ctx)
+                    raise NoSuchOption(multichar_opt, ctx=self.ctx) from None
 
                 self._match_short_opt(arg, state)
                 return
